@@ -1,1 +1,1 @@
-# Hardware - Arcade & ROM Board
+Hardware ‐ Arcade & ROM Board
